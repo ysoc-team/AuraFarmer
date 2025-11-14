@@ -1,0 +1,40 @@
+# Exclude files and folders not needed in the production image
+# VCS
+.git
+.gitignore
+
+# Env and examples
+.env
+.env.*
+.env.example
+
+# Docs and meta
+README.md
+LICENSE
+
+# Dev and tooling
+node_modules/
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+ecosystem.config.js
+deploy.sh
+tools/
+
+# Tests and configs
+coverage/
+*.test.js
+jest.config.*
+.eslintrc*
+.prettierrc*
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Local databases (mount at runtime if needed)
+*.db
